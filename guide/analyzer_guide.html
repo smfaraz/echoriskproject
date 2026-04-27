@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EchoRisk Analyzer Guide</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="guide.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="guide-page">
+    <header class="navbar guide-navbar">
+        <div class="container">
+            <a href="../index.html" class="navbar-brand">Echo Risk</a>
+            <nav id="main-nav">
+                <button class="mobile-nav-close" aria-label="Close navigation"><i class="fas fa-times"></i></button>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../analysis_page/analysis_page.html">Risk Analysis</a></li>
+                    <li><a href="analyzer_guide.html" class="active">Analyzer Guide</a></li>
+                    <li><a href="../About_us/About_us.html">About</a></li>
+                    <li><a href="../Contact_us/contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-controls">
+                <a href="../analysis_page/analysis_page.html" class="btn-primary desktop-only"><i class="fas fa-chart-line"></i> Start Analysis</a>
+                <button class="mobile-nav-toggle" aria-label="Open navigation"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <main class="guide-shell">
+        <section class="guide-hero">
+            <p class="guide-kicker">Analyzer Guide</p>
+            <h1>How to Use EchoRisk and Read the Metrics</h1>
+            <p>Use this page as a quick manual for the MSME risk analyzer. It explains what to enter, how each indicator is calculated, and how to interpret the final score.</p>
+            <div class="guide-actions">
+                <a href="../analysis_page/analysis_page.html" class="btn-primary"><i class="fas fa-chart-line"></i> Open Analyzer</a>
+                <button type="button" class="btn-secondary guide-print-btn" onclick="window.print()"><i class="fas fa-file-pdf"></i> Save Guide as PDF</button>
+            </div>
+        </section>
+
+        <section class="guide-card">
+            <h2>Quick Workflow</h2>
+            <div class="guide-steps">
+                <div>
+                    <span>1</span>
+                    <h3>Enter business details</h3>
+                    <p>Add the MSME name, industry, assets, liabilities, revenue, income, expenses, debt payments, growth, age, and market sentiment.</p>
+                </div>
+                <div>
+                    <span>2</span>
+                    <h3>Calculate insights</h3>
+                    <p>The analyzer calculates ratios and converts them into a 0 to 100 risk score. Higher score means higher financial stress.</p>
+                </div>
+                <div>
+                    <span>3</span>
+                    <h3>Read weak points</h3>
+                    <p>Review the colored status tags and recommendations. Start with the indicators marked Watch, Weak, Tight, High, Urgent, or Strained.</p>
+                </div>
+                <div>
+                    <span>4</span>
+                    <h3>Export the result</h3>
+                    <p>Use Save as PDF for a printable report, or Download Report for a standalone HTML report.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="guide-card">
+            <h2>Input Fields</h2>
+            <div class="guide-table-wrap">
+                <table class="guide-table">
+                    <thead>
+                        <tr>
+                            <th>Input</th>
+                            <th>What It Means</th>
+                            <th>Tip</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Current Assets</td>
+                            <td>Cash, receivables, inventory, and other assets expected to convert to cash within one year.</td>
+                            <td>Use the latest balance sheet value.</td>
+                        </tr>
+                        <tr>
+                            <td>Cash Balance</td>
+                            <td>Immediately available cash or bank balance.</td>
+                            <td>Do not include inventory or unpaid invoices here.</td>
+                        </tr>
+                        <tr>
+                            <td>Inventory</td>
+                            <td>Stock currently held for sale or production.</td>
+                            <td>Used to calculate quick ratio.</td>
+                        </tr>
+                        <tr>
+                            <td>Current Liabilities</td>
+                            <td>Short-term obligations due within one year.</td>
+                            <td>Include supplier dues, short-term loans, and pending statutory dues.</td>
+                        </tr>
+                        <tr>
+                            <td>Total Liabilities</td>
+                            <td>All short-term and long-term obligations.</td>
+                            <td>Used against equity to estimate leverage.</td>
+                        </tr>
+                        <tr>
+                            <td>Total Equity</td>
+                            <td>Owner capital plus retained earnings after liabilities.</td>
+                            <td>If equity is very low, leverage risk rises quickly.</td>
+                        </tr>
+                        <tr>
+                            <td>Annual Revenue</td>
+                            <td>Total sales or operating income for a year.</td>
+                            <td>Use annualized revenue if only monthly data is available.</td>
+                        </tr>
+                        <tr>
+                            <td>Annual Net Income</td>
+                            <td>Profit after expenses, interest, tax, and other costs.</td>
+                            <td>Can be negative for loss-making businesses.</td>
+                        </tr>
+                        <tr>
+                            <td>Monthly Operating Expenses</td>
+                            <td>Average monthly business running costs before debt payments.</td>
+                            <td>Include rent, salaries, utilities, raw material overhead, and recurring costs.</td>
+                        </tr>
+                        <tr>
+                            <td>Monthly Debt Payments</td>
+                            <td>Average EMI, interest, or debt repayment amount per month.</td>
+                            <td>Set to 0 if there are no monthly debt payments.</td>
+                        </tr>
+                        <tr>
+                            <td>Revenue Growth</td>
+                            <td>Recent annual or year-on-year revenue growth percentage.</td>
+                            <td>Use negative values if revenue is falling.</td>
+                        </tr>
+                        <tr>
+                            <td>Market Sentiment</td>
+                            <td>A simple estimate of current market demand and customer outlook.</td>
+                            <td>Move left for weak demand and right for strong demand.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="guide-card">
+            <h2>Metric Meanings</h2>
+            <div class="metric-guide-grid">
+                <article>
+                    <h3>Current Ratio</h3>
+                    <p><strong>Formula:</strong> Current Assets / Current Liabilities</p>
+                    <p>Shows whether short-term assets can cover short-term obligations. Around 1.5 or above is usually healthier.</p>
+                </article>
+                <article>
+                    <h3>Quick Ratio</h3>
+                    <p><strong>Formula:</strong> (Current Assets - Inventory) / Current Liabilities</p>
+                    <p>Measures liquidity without relying on inventory. Low values mean the business depends heavily on selling stock to pay bills.</p>
+                </article>
+                <article>
+                    <h3>Debt-Equity</h3>
+                    <p><strong>Formula:</strong> Total Liabilities / Total Equity</p>
+                    <p>Shows how much debt supports the business compared with owner capital. Higher values suggest heavier leverage.</p>
+                </article>
+                <article>
+                    <h3>Profit Margin</h3>
+                    <p><strong>Formula:</strong> Net Income / Annual Revenue</p>
+                    <p>Shows how much profit remains from sales. Thin or negative margins reduce the ability to absorb shocks.</p>
+                </article>
+                <article>
+                    <h3>Cash Runway</h3>
+                    <p><strong>Formula:</strong> Cash Balance / Monthly Cash Shortfall</p>
+                    <p>Estimates how many months cash can cover the current shortfall. If revenue covers expenses and debt, the tool shows no burn.</p>
+                </article>
+                <article>
+                    <h3>Debt Coverage</h3>
+                    <p><strong>Formula:</strong> Average Monthly Revenue / Monthly Debt Payments</p>
+                    <p>Shows how comfortably monthly revenue covers debt payments. Higher is better; low values indicate payment pressure.</p>
+                </article>
+                <article>
+                    <h3>Break-even Revenue</h3>
+                    <p><strong>Formula:</strong> (Operating Expenses + Debt Payments) / Industry Margin Benchmark</p>
+                    <p>Estimates the monthly revenue needed to cover monthly obligations based on the selected industry.</p>
+                </article>
+                <article>
+                    <h3>Growth Signal</h3>
+                    <p><strong>Formula:</strong> Revenue Growth Percentage</p>
+                    <p>Shows whether business momentum is expanding, stable, or contracting.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="guide-card">
+            <h2>Risk Score Interpretation</h2>
+            <div class="score-guide">
+                <div class="score-pill low">0-39 Low Risk</div>
+                <p>Financial position appears stable. Continue monthly tracking and use the report for planning.</p>
+                <div class="score-pill medium">40-69 Moderate Risk</div>
+                <p>Some indicators need attention. Review cash flow weekly and prioritize the two weakest metrics.</p>
+                <div class="score-pill high">70-100 High Risk</div>
+                <p>Financial stress is high. Freeze nonessential spending, build a short-term cash plan, and consider restructuring advice.</p>
+            </div>
+        </section>
+
+        <section class="guide-card">
+            <h2>Important Notes</h2>
+            <ul class="guide-notes">
+                <li>The analyzer is a decision-support tool, not a certified credit rating or audit.</li>
+                <li>Results depend entirely on the values entered by the user.</li>
+                <li>The website does not save accounts, sessions, or analysis data.</li>
+                <li>For formal lending, investment, or restructuring decisions, consult a qualified finance professional.</li>
+            </ul>
+        </section>
+    </main>
+
+    <script src="../script.js"></script>
+</body>
+</html>

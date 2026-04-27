@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Echo Risk - A New Dimension in Business Analysis</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <canvas id="three-canvas"></canvas>
+
+    <header class="navbar">
+        <div class="container">
+            <!-- UPDATED: Simplified logo structure -->
+            <a href="#hero" class="navbar-brand">Echo Risk</a>
+            
+            <nav id="main-nav">
+                <button class="mobile-nav-close" aria-label="Close navigation"><i class="fas fa-times"></i></button>
+                <ul>
+                    <li><a href="#hero" class="active">Home</a></li>
+                    <li><a href="analysis_page/analysis_page.html" style="color: #ff6b35;">Risk Analysis</a></li>
+                    <li><a href="guide/analyzer_guide.html">Analyzer Guide</a></li>
+                    <li><a href="About_us/About_us.html">About</a></li>
+                    <li><a href="Contact_us/contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            
+                <a href="analysis_page/analysis_page.html" class="btn-primary desktop-only"><i class="fas fa-chart-line"></i> Start Analysis</a>
+                <button class="mobile-nav-toggle" aria-label="Open navigation"><i class="fas fa-bars"></i></button>
+        </div>
+    </header>
+
+    <main id="content-container">
+        <!-- ... (Rest of your main content remains unchanged) ... -->
+        <section id="hero" class="content-section hero-content">
+            <h1 class="main-title">Navigate Risk.<br>Unlock Growth.</h1>
+            <p class="subtitle">Advanced business intelligence for MSMEs, visualized like never before.</p>
+            <div class="hero-buttons">
+                <a href="analysis_page/analysis_page.html" class="btn-primary" style="background: #ff6b35;">Start Analysis <i class="fas fa-arrow-right"></i></a>
+                <a href="guide/analyzer_guide.html" class="btn-secondary">Read Analyzer Guide</a>
+            </div>
+        </section>
+        <section id="features" class="content-section">
+            <h2 style="padding-bottom: 40px;">Comprehensive Intelligence</h2>
+            <p class="section-description">Our platform provides the tools and insights needed to make informed decisions and minimize risk.</p>
+            <div class="feature-cards">
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3>Business Analysis</h3>
+                    <p>Evaluate business health and predict potential risks with advanced analytical reporting.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-search-dollar"></i></div>
+                    <h3>Feasibility Studies</h3>
+                    <p>Gain data-driven insights and strategic recommendations for new business ventures.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-globe"></i></div>
+                    <h3>Market Analysis</h3>
+                    <p>Utilize real-time market intelligence to guide strategic business decisions.</p>
+                </div>
+            </div>
+        </section>
+        <section id="how-it-works" class="content-section">
+            <h2 style="padding-bottom: 40px;">Your Journey to Clarity</h2>
+            <p class="section-description">A simple, three-step process to transform complex data into actionable strategy.</p>
+            <div class="how-it-works-steps">
+                <div class="step">
+                    <div class="step-icon"><i class="fas fa-keyboard"></i></div>
+                    <h3>1. Input Data</h3>
+                    <p>Securely enter your key financial figures into our intuitive interface.</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon"><i class="fas fa-cogs"></i></div>
+                    <h3>2. Analyze & Visualize</h3>
+                    <p>Our algorithms process your data in real-time, creating a clear risk profile.</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon"><i class="fas fa-file-alt"></i></div>
+                    <h3>3. Gain Insights</h3>
+                    <p>Receive a comprehensive report with actionable recommendations.</p>
+                </div>
+            </div>
+        </section>
+        <section id="analyzer-guide" class="content-section guide-preview-section">
+            <h2 style="padding-bottom: 40px;">Understand the Analyzer</h2>
+            <p class="section-description">A plain-language guide explains every input, metric, risk score, and report option before users enter their business figures.</p>
+            <div class="guide-preview-grid">
+                <div class="guide-preview-item">
+                    <i class="fas fa-list-check"></i>
+                    <h3>How to Use It</h3>
+                    <p>Step-by-step instructions for entering data, reading results, and exporting reports.</p>
+                </div>
+                <div class="guide-preview-item">
+                    <i class="fas fa-calculator"></i>
+                    <h3>Metric Meanings</h3>
+                    <p>Definitions for current ratio, quick ratio, debt-equity, cash runway, break-even revenue, and more.</p>
+                </div>
+                <div class="guide-preview-item">
+                    <i class="fas fa-file-pdf"></i>
+                    <h3>Printable Guide</h3>
+                    <p>The guide page includes a print option so users can save it as a PDF.</p>
+                </div>
+            </div>
+            <div class="guide-preview-actions">
+                <a href="guide/analyzer_guide.html" class="btn-primary" style="background: #ff6b35;">Open Guide <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </section>
+        <section id="cta" class="content-section cta-section">
+             <h2 style="padding-bottom: 40px;">Ready to Secure Your Business's Future?</h2>
+            <p>Take control of your financial health. Get the data-driven clarity you need to make smarter, more profitable decisions.</p>
+            <a href="analysis_page/analysis_page.html" class="btn-primary btn-cta">Analyze My Business Now <i class="fas fa-arrow-right"></i></a>
+        </section>
+    </main>
+
+    <!-- Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js"></script>
+    
+    <!-- Your Custom Scripts -->
+    <script src="scene.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "echo-risk",
+  "version": "1.0.0",
+  "description": "Echo Risk static website and client-side analysis tool with no authentication or database state.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "check": "node --check server.js && node --check login/app.js && node --check analysis_page/app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.3"
+  }
+}
