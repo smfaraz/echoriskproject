@@ -1,4 +1,6 @@
 node_modules/
+dist/
+dist-ssr/
 .env
 npm-debug.log*
 .DS_Store
