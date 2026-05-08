@@ -6,24 +6,24 @@
     <title>Contact Us - Echo Risk | Business Analysis for MSMEs</title>
     <meta name="description" content="Contact Echo Risk for MSME business analysis, risk assessment support, and guidance on using the analyzer.">
     <meta name="theme-color" content="#0d1117">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="../analysis_page/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 </head>
 <body>
     <!-- Navbar -->
-    <header class="navbar">
+        <header class="navbar">
         <div class="container">
             <div class="logo">
-                <span>Echo Risk</span>
+                <span>EchoRisk</span>
             </div>
             <nav id="main-nav">
                 <ul>
-                    <li><a href="../index.html"><i class="fas fa-home"></i> Home</a></li>
-                    <li><a href="../analysis_page/analysis_page.html"><i class="fas fa-chart-line"></i> Risk Analysis</a></li>
-                    <li><a href="../guide/analyzer_guide.html"><i class="fas fa-book-open"></i> Analyzer Guide</a></li>
-                    <li><a href="../About_us/About_us.html"><i class="fas fa-info-circle"></i> About Us</a></li>
-                    <li><a href="#" class="active"><i class="fas fa-envelope"></i> Contact</a></li>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../analysis_page/analysis_page.html" >Risk Analysis</a></li>
+                    <li><a href="../guide/analyzer_guide.html" >Analyzer Guide</a></li>
+                    <li><a href="../About_us/About_us.html" >About Us</a></li>
+                    <li><a href="../Contact_us/contact.html" class="active">Contact</a></li>
                 </ul>
             </nav>
             <div class="header-controls">
@@ -34,25 +34,25 @@
     </header>
 
     <!-- Hero Section -->
-    <section class="contact-hero">
+    <section class="hero-section">
         <div class="container">
             <div class="hero-content">
-                <h1><i class="fas fa-handshake"></i> Get in Touch with Echo Risk</h1>
-                <p class="hero-subtitle">Connect with our business analysis experts for comprehensive risk assessment, feasibility studies, and data-driven insights. We're here to help your MSME grow with professional business intelligence.</p>
+                <h1 class="highlight-brand"><i class="fas fa-handshake"></i> Get in Touch with Echo Risk</h1>
+                <p class="subtitle">Connect with our business analysis experts for comprehensive risk assessment, feasibility studies, and data-driven insights. We're here to help your MSME grow with professional business intelligence.</p>
             </div>
         </div>
     </section>
 
     <!-- Main Contact Section -->
-    <main class="contact-main">
+    <div class="main-container"><main class="main-content" style="flex: 1; min-width: 0;">
         <div class="container">
-            <div class="contact-grid">
+            <div class="results-grid">
                 <!-- Contact Form -->
-                <section class="contact-form-section">
+                <section class="card">
                     <div class="form-container">
                         <h2><i class="fas fa-paper-plane"></i> Send us a Message</h2>
                         <form id="contactForm" class="contact-form" novalidate>
-                            <div class="form-row">
+                            <div class="input-grid">
                                 <div class="form-group">
                                     <label for="firstName" class="form-label">
                                         <i class="fas fa-user"></i> First Name
@@ -69,7 +69,7 @@
                                 </div>
                             </div>
 
-                            <div class="form-row">
+                            <div class="input-grid">
                                 <div class="form-group">
                                     <label for="email" class="form-label">
                                         <i class="fas fa-envelope"></i> Email Address
@@ -118,7 +118,7 @@
                                 <span class="error-message"></span>
                             </div>
 
-                            <button type="submit" class="btn-primary btn-full-width" id="submitBtn">
+                            <button type="submit" class="btn-analyze btn-full-width" id="submitBtn">
                                 <i class="fas fa-paper-plane"></i> Send Message
                             </button>
 
@@ -128,15 +128,15 @@
                 </section>
 
                 <!-- Contact Information -->
-                <section class="contact-info-section">
+                <section class="card">
                     <h2><i class="fas fa-address-book"></i> Contact Information</h2>
                     
-                    <div class="contact-cards">
-                        <div class="contact-card">
-                            <div class="contact-icon">
+                    <div class="features-grid">
+                        <div class="feature-item">
+                            <div >
                                 <i class="fas fa-envelope"></i>
                             </div>
-                            <div class="contact-details">
+                            <div >
                                 <h4>Email Us</h4>
                                 <p>Get expert business analysis advice</p>
                                 <a href="mailto:echorisk@biz.com" class="contact-link">echorisk@biz.com</a>
@@ -144,11 +144,11 @@
                             </div>
                         </div>
 
-                        <div class="contact-card">
-                            <div class="contact-icon">
+                        <div class="feature-item">
+                            <div >
                                 <i class="fas fa-phone"></i>
                             </div>
-                            <div class="contact-details">
+                            <div >
                                 <h4>Call Us</h4>
                                 <p>Speak directly with our analysts</p>
                                 <a href="tel:+919347800212" class="contact-link">+91 9347800212</a>
@@ -156,11 +156,11 @@
                             </div>
                         </div>
 
-                        <div class="contact-card">
-                            <div class="contact-icon">
+                        <div class="feature-item">
+                            <div >
                                 <i class="fas fa-map-marker-alt"></i>
                             </div>
-                            <div class="contact-details">
+                            <div >
                                 <h4>Visit Us</h4>
                                 <p>Innovation & Incubation Center</p>
                                 <address class="contact-link">
@@ -172,11 +172,11 @@
                             </div>
                         </div>
 
-                        <div class="contact-card">
-                            <div class="contact-icon">
+                        <div class="feature-item">
+                            <div >
                                 <i class="fas fa-clock"></i>
                             </div>
-                            <div class="contact-details">
+                            <div >
                                 <h4>Business Hours</h4>
                                 <p>When our experts are available</p>
                                 <div class="contact-link">
@@ -189,11 +189,11 @@
                     </div>
 
                     <!-- Support Message -->
-                    <div class="support-message">
-                        <div class="support-icon">
+                    <div class="welcome-section">
+                        <div >
                             <i class="fas fa-chart-line"></i>
                         </div>
-                        <div class="support-content">
+                        <div >
                             <h4>Need Help with Risk Analysis?</h4>
                             <p>Our business analysis experts are ready to help you understand your MSME's financial health and growth opportunities. Whether you need guidance on interpreting results or want to explore custom solutions, Echo Risk is here to support your business success.</p>
                         </div>
@@ -201,39 +201,10 @@
                 </section>
             </div>
         </div>
-    </main>
-
+    </main></div>
     <!-- Footer -->
-    <footer>
-        <div class="container">
-            <div class="footer-col about-us">
-                <div class="logo">
-                    <img src="../images/logo.png" alt="Echo Risk Logo">
-                    <span>Echo Risk</span>
-                </div>
-                <p>Professional Business Intelligence</p>
-                <p>Empowering MSMEs with data-driven insights through comprehensive business analysis and risk assessment tools. Make informed decisions with our advanced analytics platform.</p>
-                <p><i class="fas fa-envelope"></i> echorisk@biz.com</p>
-                <p><i class="fas fa-phone"></i> +91 9347800212</p>
-                <p><i class="fas fa-map-marker-alt"></i> IIC, GPREC Campus, Kurnool, 518007</p>
-            </div>
-            
-            <div class="footer-buttons-group">
-                <h4>Quick Links</h4>
-                <div class="hero-buttons">
-                    <a href="../analysis_page/analysis_page.html" class="btn-secondary">Risk Analysis</a>
-                    <a href="../guide/analyzer_guide.html" class="btn-secondary">Analyzer Guide</a>
-                    <a href="../About_us/About_us.html" class="btn-secondary">About Us</a>
-                    <a href="#" class="btn-secondary">Case Studies</a>
-                    <a href="#" class="btn-secondary">Resources</a>
-                </div>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <div class="container">
-                <p>&copy; 2025 Echo Risk. All rights reserved. Professional Business Analysis for MSMEs.</p>
-            </div>
-        </div>
+        <footer>
+        <p>&copy; 2025 EchoRisk. All rights reserved.</p>
     </footer>
 
     <script type="module" src="app.js"></script>

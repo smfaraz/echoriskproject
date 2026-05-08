@@ -4,46 +4,47 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>EchoRisk Analyzer Guide</title>
-    <link rel="stylesheet" href="../style.css">
-    <link rel="stylesheet" href="guide.css">
+    <link rel="stylesheet" href="../analysis_page/style.css">
+    
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body class="guide-page">
-    <header class="navbar guide-navbar">
+        <header class="navbar">
         <div class="container">
-            <a href="../index.html" class="navbar-brand">Echo Risk</a>
+            <div class="logo">
+                <span>EchoRisk</span>
+            </div>
             <nav id="main-nav">
-                <button class="mobile-nav-close" aria-label="Close navigation"><i class="fas fa-times"></i></button>
                 <ul>
                     <li><a href="../index.html">Home</a></li>
-                    <li><a href="../analysis_page/analysis_page.html">Risk Analysis</a></li>
-                    <li><a href="analyzer_guide.html" class="active">Analyzer Guide</a></li>
-                    <li><a href="../About_us/About_us.html">About</a></li>
-                    <li><a href="../Contact_us/contact.html">Contact</a></li>
+                    <li><a href="../analysis_page/analysis_page.html" >Risk Analysis</a></li>
+                    <li><a href="../guide/analyzer_guide.html" class="active">Analyzer Guide</a></li>
+                    <li><a href="../About_us/About_us.html" >About Us</a></li>
+                    <li><a href="../Contact_us/contact.html" >Contact</a></li>
                 </ul>
             </nav>
             <div class="header-controls">
-                <a href="../analysis_page/analysis_page.html" class="btn-primary desktop-only"><i class="fas fa-chart-line"></i> Start Analysis</a>
                 <button class="mobile-nav-toggle" aria-label="Open navigation"><i class="fas fa-bars"></i></button>
+                <button class="mobile-nav-close" aria-label="Close navigation"><i class="fas fa-times"></i></button>
             </div>
         </div>
     </header>
 
-    <main class="guide-shell">
-        <section class="guide-hero">
-            <p class="guide-kicker">Analyzer Guide</p>
+    <main class="main-container" style="display: block;">
+        <section class="welcome-section">
+            <p class="eyebrow">Analyzer Guide</p>
             <h1>How to Use EchoRisk and Read the Metrics</h1>
             <p>Use this page as a quick manual for the MSME risk analyzer. It explains what to enter, how each indicator is calculated, and how to interpret the final score.</p>
-            <div class="guide-actions">
+            <div class="report-actions">
                 <a href="../analysis_page/analysis_page.html" class="btn-primary"><i class="fas fa-chart-line"></i> Open Analyzer</a>
                 <button type="button" class="btn-secondary guide-print-btn" onclick="window.print()"><i class="fas fa-file-pdf"></i> Save Guide as PDF</button>
             </div>
         </section>
 
-        <section class="guide-card">
+        <section class="card">
             <h2>Quick Workflow</h2>
-            <div class="guide-steps">
+            <div class="features-grid">
                 <div>
                     <span>1</span>
                     <h3>Enter business details</h3>
@@ -67,7 +68,7 @@
             </div>
         </section>
 
-        <section class="guide-card">
+        <section class="card">
             <h2>Input Fields</h2>
             <div class="guide-table-wrap">
                 <table class="guide-table">
@@ -144,53 +145,53 @@
             </div>
         </section>
 
-        <section class="guide-card">
+        <section class="card">
             <h2>Metric Meanings</h2>
-            <div class="metric-guide-grid">
-                <article>
+            <div class="features-grid">
+                <div class="feature-item">
                     <h3>Current Ratio</h3>
                     <p><strong>Formula:</strong> Current Assets / Current Liabilities</p>
                     <p>Shows whether short-term assets can cover short-term obligations. Around 1.5 or above is usually healthier.</p>
-                </article>
-                <article>
+                </div>
+                <div class="feature-item">
                     <h3>Quick Ratio</h3>
                     <p><strong>Formula:</strong> (Current Assets - Inventory) / Current Liabilities</p>
                     <p>Measures liquidity without relying on inventory. Low values mean the business depends heavily on selling stock to pay bills.</p>
-                </article>
-                <article>
+                </div>
+                <div class="feature-item">
                     <h3>Debt-Equity</h3>
                     <p><strong>Formula:</strong> Total Liabilities / Total Equity</p>
                     <p>Shows how much debt supports the business compared with owner capital. Higher values suggest heavier leverage.</p>
-                </article>
-                <article>
+                </div>
+                <div class="feature-item">
                     <h3>Profit Margin</h3>
                     <p><strong>Formula:</strong> Net Income / Annual Revenue</p>
                     <p>Shows how much profit remains from sales. Thin or negative margins reduce the ability to absorb shocks.</p>
-                </article>
-                <article>
+                </div>
+                <div class="feature-item">
                     <h3>Cash Runway</h3>
                     <p><strong>Formula:</strong> Cash Balance / Monthly Cash Shortfall</p>
                     <p>Estimates how many months cash can cover the current shortfall. If revenue covers expenses and debt, the tool shows no burn.</p>
-                </article>
-                <article>
+                </div>
+                <div class="feature-item">
                     <h3>Debt Coverage</h3>
                     <p><strong>Formula:</strong> Average Monthly Revenue / Monthly Debt Payments</p>
                     <p>Shows how comfortably monthly revenue covers debt payments. Higher is better; low values indicate payment pressure.</p>
-                </article>
-                <article>
+                </div>
+                <div class="feature-item">
                     <h3>Break-even Revenue</h3>
                     <p><strong>Formula:</strong> (Operating Expenses + Debt Payments) / Industry Margin Benchmark</p>
                     <p>Estimates the monthly revenue needed to cover monthly obligations based on the selected industry.</p>
-                </article>
-                <article>
+                </div>
+                <div class="feature-item">
                     <h3>Growth Signal</h3>
                     <p><strong>Formula:</strong> Revenue Growth Percentage</p>
                     <p>Shows whether business momentum is expanding, stable, or contracting.</p>
-                </article>
+                </div>
             </div>
         </section>
 
-        <section class="guide-card">
+        <section class="card">
             <h2>Risk Score Interpretation</h2>
             <div class="score-guide">
                 <div class="score-pill low">0-39 Low Risk</div>
@@ -202,7 +203,7 @@
             </div>
         </section>
 
-        <section class="guide-card">
+        <section class="card">
             <h2>Important Notes</h2>
             <ul class="guide-notes">
                 <li>The analyzer is a decision-support tool, not a certified credit rating or audit.</li>

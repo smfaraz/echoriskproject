@@ -2,8 +2,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
 
 :root {
-    --primary-color: #007bff;
-    --secondary-color: #6c757d;
+    --primary-color: #ff6b35;
+    --secondary-color: #a0a8b1;
     --accent-color: #28a745;
     --dark-bg: #0d1117;
     --glass-bg: rgba(16, 20, 27, 0.65);
@@ -30,7 +30,10 @@ body {
     font-family: 'Poppins', sans-serif;
     line-height: 1.6;
     color: var(--light-text-color);
-    background-color: var(--dark-bg);
+    background:
+        radial-gradient(circle at top left, rgba(255, 107, 53, 0.12), transparent 32rem),
+        radial-gradient(circle at 80% 10%, rgba(255, 107, 53, 0.10), transparent 28rem),
+        linear-gradient(180deg, #0d1117 0%, #10141b 48%, #0d1117 100%);
     min-height: 100vh;
     display: flex;
     flex-direction: column;
@@ -44,7 +47,10 @@ body {
 
 /* Navbar */
 .navbar {
-    background-color: var(--dark-bg);
+    background:
+        radial-gradient(circle at top left, rgba(255, 107, 53, 0.12), transparent 32rem),
+        radial-gradient(circle at 80% 10%, rgba(255, 107, 53, 0.10), transparent 28rem),
+        linear-gradient(180deg, #0d1117 0%, #10141b 48%, #0d1117 100%);
     padding: 15px 0;
     color: var(--light-text-color);
     box-shadow: var(--shadow-light);
@@ -193,7 +199,7 @@ body {
 
 /* Hero Section */
 .contact-hero {
-    background: linear-gradient(135deg, rgba(0, 123, 255, 0.1), rgba(40, 167, 69, 0.1));
+    background: linear-gradient(135deg, rgba(255, 107, 53, 0.1), rgba(40, 167, 69, 0.1));
     padding: 80px 0 60px;
     text-align: center;
     border-bottom: 1px solid var(--border-color);
@@ -304,7 +310,7 @@ body {
 .form-control:focus {
     outline: none;
     border-color: var(--primary-color);
-    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+    box-shadow: 0 0 0 3px rgba(255, 107, 53, 0.1);
 }
 
 .form-control.error {
@@ -342,7 +348,7 @@ textarea.form-control {
     align-items: center;
     justify-content: center;
     padding: 15px 30px;
-    background: linear-gradient(135deg, var(--primary-color), #0056b3);
+    background: linear-gradient(135deg, var(--primary-color), #e55a2b);
     color: var(--light-text-color);
     border: none;
     border-radius: 50px;
@@ -355,7 +361,7 @@ textarea.form-control {
 
 .btn-primary:hover {
     transform: translateY(-3px);
-    box-shadow: 0 10px 25px rgba(0, 123, 255, 0.4);
+    box-shadow: 0 10px 25px rgba(255, 107, 53, 0.4);
 }
 
 .btn-full-width {
@@ -408,9 +414,9 @@ textarea.form-control {
 }
 
 .form-message.loading {
-    background-color: rgba(0, 123, 255, 0.1);
+    background-color: rgba(255, 107, 53, 0.1);
     color: var(--primary-color);
-    border: 1px solid rgba(0, 123, 255, 0.2);
+    border: 1px solid rgba(255, 107, 53, 0.2);
 }
 
 /* Contact Info Section */
@@ -455,7 +461,7 @@ textarea.form-control {
 }
 
 .contact-icon {
-    background: linear-gradient(45deg, var(--primary-color), #0069d9);
+    background: linear-gradient(45deg, var(--primary-color), #e55a2b);
     color: var(--light-text-color);
     width: 50px;
     height: 50px;
@@ -539,7 +545,10 @@ address.contact-link {
 
 /* Footer */
 footer {
-    background-color: var(--dark-bg);
+    background:
+        radial-gradient(circle at top left, rgba(255, 107, 53, 0.12), transparent 32rem),
+        radial-gradient(circle at 80% 10%, rgba(255, 107, 53, 0.10), transparent 28rem),
+        linear-gradient(180deg, #0d1117 0%, #10141b 48%, #0d1117 100%);
     color: var(--light-text-color);
     padding: 60px 0 20px;
     font-size: 0.95rem;

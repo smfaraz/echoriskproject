@@ -47,6 +47,7 @@ window.addEventListener('DOMContentLoaded', function() {
         recommendationsList: document.getElementById('recommendationsList'),
         savePdfBtn: document.getElementById('savePdfBtn'),
         downloadReportBtn: document.getElementById('downloadReportBtn'),
+        getAiInsightsBtn: document.getElementById('getAiInsightsBtn'),
         whatIfFeature: document.getElementById('whatIfFeature'),
         whatIfChart: document.getElementById('whatIfChart'),
         mainNav: document.getElementById('main-nav'),
@@ -568,6 +569,101 @@ window.addEventListener('DOMContentLoaded', function() {
             if (!lastAnalysis) runAnalysis();
             if (lastAnalysis) downloadHtmlReport(lastAnalysis);
         });
+    }
+
+    if (elements.getAiInsightsBtn) {
+        elements.getAiInsightsBtn.addEventListener('click', async () => {
+            if (!lastAnalysis) runAnalysis();
+            if (!lastAnalysis) return;
+
+            let apiKey = (typeof import.meta !== 'undefined' && import.meta.env && import.meta.env.VITE_GEMINI_API_KEY) || localStorage.getItem('gemini_api_key');
+            if (!apiKey) {
+                apiKey = prompt('Enter your Google Gemini API Key for advanced AI insights (Stored locally only):');
+                if (apiKey) {
+                    localStorage.setItem('gemini_api_key', apiKey);
+                } else {
+                    return;
+                }
+            }
+            
+            try {
+                const originalHtml = elements.getAiInsightsBtn.innerHTML;
+                elements.getAiInsightsBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Analyzing...';
+                elements.getAiInsightsBtn.disabled = true;
+                
+                await fetchAiInsights(apiKey, lastAnalysis.data, lastAnalysis.metrics, lastAnalysis.risk);
+                
+                elements.getAiInsightsBtn.innerHTML = '<i class="fas fa-check"></i> AI Analysis Complete';
+                setTimeout(() => {
+                    elements.getAiInsightsBtn.innerHTML = originalHtml;
+                    elements.getAiInsightsBtn.disabled = false;
+                }, 3000);
+            } catch (error) {
+                alert('AI Analysis failed. Check your API key or network connection. Error: ' + error.message);
+                if(error.message.includes('API key') || error.message.includes('400') || error.message.includes('403')) {
+                    localStorage.removeItem('gemini_api_key');
+                }
+                elements.getAiInsightsBtn.innerHTML = '<i class="fas fa-brain"></i> AI Deep Analysis';
+                elements.getAiInsightsBtn.disabled = false;
+            }
+        });
+    }
+
+    async function fetchAiInsights(apiKey, data, metrics, risk) {
+        const promptText = `
+        Act as an expert financial risk analyst for MSMEs. Analyze the following business data and provide deep, actionable insights and recommendations.
+        Business Name: ${data.name}
+        Industry: ${data.industry}
+        Annual Revenue: INR ${data.totalRevenue}
+        Current Ratio: ${metrics.currentRatio.toFixed(2)}
+        Quick Ratio: ${metrics.quickRatio.toFixed(2)}
+        Debt to Equity: ${metrics.debtToEquity.toFixed(2)}
+        Profit Margin: ${(metrics.profitMargin * 100).toFixed(1)}%
+        Cash Runway: ${metrics.cashRunway === Infinity ? 'Infinite' : metrics.cashRunway.toFixed(1) + ' months'}
+        Risk Score: ${risk.score}/100 (${risk.level})
+        
+        Provide your response in strict JSON format with exactly two arrays of strings:
+        {
+          "insights": ["Insight 1", "Insight 2", ...],
+          "recommendations": ["Recommendation 1", "Recommendation 2", ...]
+        }
+        Keep the insights and recommendations highly specific to the numbers provided. Limit to 3-5 items per array. Do not include markdown blocks or any text outside the JSON object.
+        `;
+
+        const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${apiKey}`, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify({
+                contents: [{ parts: [{ text: promptText }] }],
+                generationConfig: {
+                    responseMimeType: "application/json"
+                }
+            })
+        });
+
+        if (!response.ok) {
+            throw new Error(`API returned ${response.status}`);
+        }
+
+        const json = await response.json();
+        const textResponse = json.candidates[0].content.parts[0].text;
+        let parsed;
+        try {
+            parsed = JSON.parse(textResponse);
+        } catch(e) {
+            // attempt to clean markdown if Gemini still sends it
+            const cleaned = textResponse.replace(/\`\`\`json/g, '').replace(/\`\`\`/g, '').trim();
+            parsed = JSON.parse(cleaned);
+        }
+
+        if (parsed.insights && parsed.insights.length > 0) {
+            renderList(elements.insightsList, parsed.insights);
+        }
+        if (parsed.recommendations && parsed.recommendations.length > 0) {
+            renderList(elements.recommendationsList, parsed.recommendations);
+        }
     }
 
     if (elements.marketSentiment && elements.sentimentValue) {
